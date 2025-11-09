@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.venv/
+.build/
+.env
+.env.*
+*.log
+logs/
+# Poetry
+poetry.lock
+# Build artifacts
+dist/
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+.idea/
